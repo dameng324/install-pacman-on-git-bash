@@ -29,7 +29,7 @@ It is intended for **Git Bash users on Windows** who want to use pacman and rela
 
 - **Windows OS** (script must run in Git Bash).  
   The script **will fail** if run on Linux, macOS, or WSL.
-- **Git Bash** installed and run as Administrator.
+- **Git Bash** installed and run as **Administrator**. 
 - **7-Zip** version **24.01 or newer** installed and accessible in PATH or at:
   ```
   C:\Program Files\7-Zip\7z.exe
@@ -44,14 +44,14 @@ It is intended for **Git Bash users on Windows** who want to use pacman and rela
 Run the script normally to select mirror and cleanup options interactively:
 
 ```bash
-./bootstrap-pacman.sh
+bash <(curl -fsSL https://raw.githubusercontent.com/dameng324/install-pacman-on-git-bash/main/install.sh)
 ```
 
 ### Non-Interactive Mode
 For automation (CI/CD or unattended setups), use the following options:
 
 ```bash
-./bootstrap-pacman.sh --non-interactive --mirror tsinghua --cleanup
+bash <(curl -fsSL https://raw.githubusercontent.com/dameng324/install-pacman-on-git-bash/main/install.sh) --non-interactive --mirror tsinghua --cleanup
 ```
 
 #### Available Flags

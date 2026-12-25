@@ -84,9 +84,9 @@ DOWNLOAD_DIR="$HOME/msys2-bootstrap-packages"
 EXTRACT_DIR="$HOME/msys2-bootstrap-extracted"
 
 PKGS=(
-  "$BASE_URL/pacman-6.1.0-4-x86_64.pkg.tar.zst"
-  "$BASE_URL/pacman-mirrors-20240523-1-any.pkg.tar.zst"
-  "$BASE_URL/msys2-keyring-1~20240410-2-any.pkg.tar.zst"
+  "$BASE_URL/pacman-6.1.0-11-x86_64.pkg.tar.zst"
+  "$BASE_URL/pacman-mirrors-20250220-1-any.pkg.tar.zst"
+  "$BASE_URL/msys2-keyring-1~20250214-1-any.pkg.tar.zst"
 )
 
 ########################################
